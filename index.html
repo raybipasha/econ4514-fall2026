@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ECON 4514 · Applied Analysis of Banking and Financial Markets · Fall 2026</title>
+</head>
+<body style="margin:0; padding:0; background:#F4F6F9;">
+
+<!--
+  ECON 4514 — Fall 2026 landing page
+  Corporate navy + gold palette — banking/financial-markets brand feel,
+  distinct from the brighter ECON 2006 page.
+  100% inline-styled — no <style>/<script>/onclick, no
+  position:fixed/sticky — since Canvas strips all of those on save.
+  To embed: copy everything between the <div id="econ4514-page"> tags
+  (not the outer html/head/body) into Canvas Pages → HTML Editor.
+-->
+
+<div id="econ4514-page" style="background:#F4F6F9; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color:#0B2545; line-height:1.65;">
+
+  <!-- QUICK NAV (static, not fixed) -->
+  <div style="padding:.9rem 2rem; text-align:center; background:#0B2545;">
+    <span style="font-size:.7rem; letter-spacing:.1em; color:#F4F6F9;">
+      <a href="#objective" style="color:#F4F6F9; text-decoration:none; margin:0 .6rem;">Objective</a>·
+      <a href="#info" style="color:#F4F6F9; text-decoration:none; margin:0 .6rem;">Course&nbsp;Info</a>·
+      <a href="#modules" style="color:#F4F6F9; text-decoration:none; margin:0 .6rem;">Modules</a>·
+      <a href="#assessments" style="color:#F4F6F9; text-decoration:none; margin:0 .6rem;">Assessments</a>·
+      <a href="#grading" style="color:#F4F6F9; text-decoration:none; margin:0 .6rem;">Grading</a>·
+      <a href="#textbook" style="color:#F4F6F9; text-decoration:none; margin:0 .6rem;">Textbook</a>·
+      <a href="#policies" style="color:#F4F6F9; text-decoration:none; margin:0 .6rem;">Policies</a>
+    </span>
+  </div>
+
+  <!-- HERO — two-column: title/CTA left, quick-facts card right -->
+  <div style="padding:3.5rem 2rem; background:radial-gradient(ellipse 60% 50% at 15% 25%, rgba(11,37,69,.07) 0%, transparent 70%), radial-gradient(ellipse 55% 55% at 88% 20%, rgba(150,116,42,.10) 0%, transparent 70%), radial-gradient(ellipse 50% 50% at 50% 95%, rgba(85,103,125,.07) 0%, transparent 70%), linear-gradient(180deg, #F4F6F9 0%, #E8ECF1 100%);">
+    <div style="max-width:1120px; margin:0 auto; display:flex; flex-wrap:wrap; gap:3rem; align-items:center;">
+
+      <div style="flex:1 1 420px;">
+        <div style="display:inline-block; font-size:.72rem; font-weight:800; letter-spacing:.18em; text-transform:uppercase; background:#96742A; color:#ffffff; padding:.35rem 1rem; border-radius:2rem; margin-bottom:1.5rem;">Virginia Tech · Applied Analysis of Banking &amp; Financial Markets</div>
+
+        <div style="font-family:Georgia, 'Times New Roman', serif; font-size:clamp(2.4rem, 7vw, 4.4rem); font-weight:700; letter-spacing:-.01em; line-height:1.05; color:#0B2545;">ECON 4514</div>
+
+        <p style="font-size:1.05rem; color:#5B6B80; max-width:460px; margin:1.1rem 0 0;">How banks and markets actually price risk — and what happens, in real time, when they get it wrong.</p>
+
+        <p style="font-family:Georgia, 'Times New Roman', serif; font-style:italic; font-size:1.05rem; color:#0B2545; max-width:480px; margin:1.5rem 0 0;">Why did a bank with an "AAA" balance sheet collapse in 48 hours? What is a share of stock, really, if not an option on a company's assets? How do you put a price on a risk you haven't taken yet?</p>
+
+        <div style="margin-top:2rem;">
+          <a href="#modules" style="display:inline-block; padding:.8rem 2.1rem; font-size:.85rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; text-decoration:none; border-radius:.3rem; background:#0B2545; color:#ffffff;">Explore the Course</a>
+        </div>
+      </div>
+
+      <div style="flex:1 1 280px; background:#ffffff; border:1px solid #D7DCE3; border-radius:.75rem; padding:1.6rem;">
+        <div style="font-size:.68rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:#7A5D22; margin-bottom:1rem;">Quick Facts</div>
+        <div style="display:flex; justify-content:space-between; padding:.55rem 0; border-bottom:1px solid #E7E9EE; font-size:.85rem;"><span style="color:#5B6B80;">Semester</span><span style="color:#0B2545; font-weight:700; text-align:right;">Fall 2026 · Aug 24 – Dec 16</span></div>
+        <div style="display:flex; justify-content:space-between; padding:.55rem 0; border-bottom:1px solid #E7E9EE; font-size:.85rem;"><span style="color:#5B6B80;">Class Time</span><span style="color:#0B2545; font-weight:700; text-align:right;">MWF · 1:25 – 2:15 PM</span></div>
+        <div style="display:flex; justify-content:space-between; padding:.55rem 0; border-bottom:1px solid #E7E9EE; font-size:.85rem;"><span style="color:#5B6B80;">Format</span><span style="color:#0B2545; font-weight:700; text-align:right;">In-Person · DER 1084</span></div>
+        <div style="display:flex; justify-content:space-between; padding:.55rem 0; border-bottom:1px solid #E7E9EE; font-size:.85rem;"><span style="color:#5B6B80;">Credit Hours</span><span style="color:#0B2545; font-weight:700; text-align:right;">3</span></div>
+        <div style="display:flex; justify-content:space-between; padding:.55rem 0; font-size:.85rem;"><span style="color:#5B6B80;">Prerequisite</span><span style="color:#0B2545; font-weight:700; text-align:right;">ECON 3254 / ECON 4304</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- DASHBOARD BODY: sidebar + main -->
+  <div style="max-width:1200px; margin:0 auto; padding:3.5rem 2rem; display:flex; flex-wrap:wrap; gap:2.5rem;">
+
+    <!-- ══════ SIDEBAR ══════ -->
+    <div style="flex:1 1 300px; max-width:380px; display:flex; flex-direction:column; gap:1.75rem;">
+
+      <!-- COURSE INFO -->
+      <div id="info" style="background:#ffffff; border:1px solid #D7DCE3; border-radius:.75rem; padding:1.6rem;">
+        <div style="display:inline-block; font-size:.66rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; background:rgba(150,116,42,.12); color:#7A5D22; padding:.2rem .6rem; border-radius:.25rem; margin-bottom:1rem;">Course Info</div>
+
+        <div style="display:flex; justify-content:space-between; gap:.75rem; padding:.5rem 0; border-bottom:1px solid #E7E9EE; font-size:.83rem;"><span style="color:#5B6B80;">Instructor</span><span style="color:#0B2545; font-weight:600; text-align:right;">Dr. Bipasha Ray</span></div>
+        <div style="display:flex; justify-content:space-between; gap:.75rem; padding:.5rem 0; border-bottom:1px solid #E7E9EE; font-size:.83rem;"><span style="color:#5B6B80;">Email</span><span style="text-align:right;"><a href="mailto:bipasha@vt.edu" style="color:#7A5D22; text-decoration:none; font-weight:600;">bipasha@vt.edu</a></span></div>
+        <div style="display:flex; justify-content:space-between; gap:.75rem; padding:.5rem 0; border-bottom:1px solid #E7E9EE; font-size:.83rem;"><span style="color:#5B6B80;">Office</span><span style="color:#0B2545; font-weight:600; text-align:right;">222B War Memorial Hall</span></div>
+        <div style="display:flex; justify-content:space-between; gap:.75rem; padding:.5rem 0; border-bottom:1px solid #E7E9EE; font-size:.83rem;"><span style="color:#5B6B80;">Office Hours</span><span style="color:#0B2545; font-weight:600; text-align:right;">Thu 10:00 AM–12:00 PM, or by appt.</span></div>
+        <div style="display:flex; justify-content:space-between; gap:.75rem; padding:.5rem 0; border-bottom:1px solid #E7E9EE; font-size:.83rem;"><span style="color:#5B6B80;">Virtual Office Hours</span><span style="text-align:right;"><a href="https://virginiatech.zoom.us/my/bipasharay" style="color:#7A5D22; text-decoration:none; font-weight:600;">Zoom link →</a></span></div>
+        <div style="display:flex; justify-content:space-between; gap:.75rem; padding:.5rem 0; border-bottom:1px solid #E7E9EE; font-size:.83rem;"><span style="color:#5B6B80;">Email Response Time</span><span style="color:#0B2545; font-weight:600; text-align:right;">Under 24 hours</span></div>
+
+        <div style="display:flex; justify-content:space-between; gap:.75rem; padding:.5rem 0; border-bottom:1px solid #E7E9EE; font-size:.83rem;"><span style="color:#5B6B80;">Classroom</span><span style="color:#0B2545; font-weight:600; text-align:right;">DER 1084</span></div>
+        <div style="display:flex; justify-content:space-between; gap:.75rem; padding:.5rem 0; border-bottom:1px solid #E7E9EE; font-size:.83rem;"><span style="color:#5B6B80;">Semester Dates</span><span style="color:#0B2545; font-weight:600; text-align:right;">Aug 24 – Dec 16, 2026</span></div>
+        <div style="display:flex; justify-content:space-between; gap:.75rem; padding:.5rem 0; border-bottom:1px solid #E7E9EE; font-size:.83rem;"><span style="color:#5B6B80;">Midterm</span><span style="color:#0B2545; font-weight:600; text-align:right;">Date TBD · in class (50 min)</span></div>
+        <div style="display:flex; justify-content:space-between; gap:.75rem; padding:.5rem 0; border-bottom:1px solid #E7E9EE; font-size:.83rem;"><span style="color:#5B6B80;">Final Exam</span><span style="color:#0B2545; font-weight:600; text-align:right;">Dec 15, 2026 · 7:45–9:45 PM</span></div>
+        <div style="display:flex; justify-content:space-between; gap:.75rem; padding:.5rem 0; font-size:.83rem;"><span style="color:#5B6B80;">Canvas</span><span style="text-align:right;"><a href="https://canvas.vt.edu/courses/234715" style="color:#7A5D22; text-decoration:none; font-weight:600;">course site →</a></span></div>
+
+        <p style="margin-top:1rem; font-size:.76rem; color:#5B6B80;">Both exams meet in DER 1084, the usual classroom. All course materials are posted on Canvas — check regularly.</p>
+      </div>
+
+      <!-- GRADING -->
+      <div id="grading" style="background:#ffffff; border:1px solid #D7DCE3; border-radius:.75rem; padding:1.6rem;">
+        <div style="display:inline-block; font-size:.66rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; background:rgba(150,116,42,.12); color:#7A5D22; padding:.2rem .6rem; border-radius:.25rem; margin-bottom:1rem;">Grading</div>
+
+        <div style="margin-bottom:.85rem;">
+          <div style="display:flex; justify-content:space-between; font-size:.8rem; margin-bottom:.35rem;"><span style="color:#0B2545; font-weight:500;">Midterm</span><span style="color:#5B6B80; font-weight:600;">25%</span></div>
+          <div style="height:8px; background:#E7E9EE; border-radius:5px; overflow:hidden; border:1px solid #D7DCE3;"><div style="height:100%; border-radius:5px; background:linear-gradient(90deg,#0B2545,#96742A); width:25%;"></div></div>
+        </div>
+        <div style="margin-bottom:.85rem;">
+          <div style="display:flex; justify-content:space-between; font-size:.8rem; margin-bottom:.35rem;"><span style="color:#0B2545; font-weight:500;">Final Exam</span><span style="color:#5B6B80; font-weight:600;">25%</span></div>
+          <div style="height:8px; background:#E7E9EE; border-radius:5px; overflow:hidden; border:1px solid #D7DCE3;"><div style="height:100%; border-radius:5px; background:linear-gradient(90deg,#0B2545,#96742A); width:25%;"></div></div>
+        </div>
+        <div style="margin-bottom:.85rem;">
+          <div style="display:flex; justify-content:space-between; font-size:.8rem; margin-bottom:.35rem;"><span style="color:#0B2545; font-weight:500;">Homework</span><span style="color:#5B6B80; font-weight:600;">20%</span></div>
+          <div style="height:8px; background:#E7E9EE; border-radius:5px; overflow:hidden; border:1px solid #D7DCE3;"><div style="height:100%; border-radius:5px; background:linear-gradient(90deg,#0B2545,#96742A); width:20%;"></div></div>
+        </div>
+        <div style="margin-bottom:.85rem;">
+          <div style="display:flex; justify-content:space-between; font-size:.8rem; margin-bottom:.35rem;"><span style="color:#0B2545; font-weight:500;">Quizzes</span><span style="color:#5B6B80; font-weight:600;">20%</span></div>
+          <div style="height:8px; background:#E7E9EE; border-radius:5px; overflow:hidden; border:1px solid #D7DCE3;"><div style="height:100%; border-radius:5px; background:linear-gradient(90deg,#0B2545,#96742A); width:20%;"></div></div>
+        </div>
+        <div style="margin-bottom:1.1rem;">
+          <div style="display:flex; justify-content:space-between; font-size:.8rem; margin-bottom:.35rem;"><span style="color:#0B2545; font-weight:500;">Cases</span><span style="color:#5B6B80; font-weight:600;">10%</span></div>
+          <div style="height:8px; background:#E7E9EE; border-radius:5px; overflow:hidden; border:1px solid #D7DCE3;"><div style="height:100%; border-radius:5px; background:linear-gradient(90deg,#0B2545,#96742A); width:10%;"></div></div>
+        </div>
+
+        <a href="https://canvas.vt.edu/courses/234715/grades" style="display:block; text-align:center; padding:.55rem 1rem; font-size:.74rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#fff; background:#0B2545; border-radius:.3rem; text-decoration:none;">📊 View My Grades</a>
+        <p style="margin-top:.9rem; font-size:.76rem; color:#5B6B80;">Detailed letter-grade scale posted on Canvas.</p>
+      </div>
+
+      <!-- TEXTBOOK -->
+      <div id="textbook" style="background:#ffffff; border:1px solid #D7DCE3; border-radius:.75rem; padding:1.6rem; border-left:5px solid #96742A;">
+        <div style="display:inline-block; font-size:.66rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; background:rgba(150,116,42,.12); color:#7A5D22; padding:.2rem .6rem; border-radius:.25rem; margin-bottom:1rem;">Required Text</div>
+        <div style="display:flex; gap:1rem; align-items:flex-start;">
+          <div style="font-size:2.4rem; flex-shrink:0;">📘</div>
+          <div>
+            <div style="font-size:.95rem; font-weight:700; color:#0B2545; margin-bottom:.3rem;">Financial Economics, 2nd Ed.</div>
+            <div style="font-size:.8rem; color:#5B6B80; margin-bottom:.6rem;">Bodie, Merton, &amp; Cleeton · Prentice Hall</div>
+            <div style="font-size:.75rem; color:#0B2545; font-family:monospace; margin-bottom:.15rem;">ISBN: 978-0-13-185615-8</div>
+            <div style="margin-top:.6rem; font-size:.76rem; color:#5B6B80; font-style:italic;">More theoretical, less "stock-picking" than a standard investments text — that's exactly the point this semester.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GOOD TO KNOW -->
+      <div style="display:flex; flex-direction:column; gap:.75rem;">
+        <div style="border-radius:.6rem; padding:1.1rem 1.3rem; background:#0B2545;">
+          <div style="font-size:.85rem; font-weight:800; color:#fff;">🔒 LockDown Browser</div>
+          <div style="font-size:.78rem; line-height:1.5; color:rgba(255,255,255,.85); margin-top:.3rem;">Required for the Midterm, the Final, and every quiz. Not for homework or cases.</div>
+        </div>
+        <div style="border-radius:.6rem; padding:1.1rem 1.3rem; background:#2F4F7D;">
+          <div style="font-size:.85rem; font-weight:800; color:#fff;">💻 Bring a Laptop on Fridays</div>
+          <div style="font-size:.78rem; line-height:1.5; color:rgba(255,255,255,.85); margin-top:.3rem;">Mon/Wed build the theory. Starting Week 2, Fridays are a hands-on Excel data lab — no programming required.</div>
+        </div>
+        <div style="border-radius:.6rem; padding:1.1rem 1.3rem; background:#55677D;">
+          <div style="font-size:.85rem; font-weight:800; color:#fff;">🎓 Attendance</div>
+          <div style="font-size:.78rem; line-height:1.5; color:rgba(255,255,255,.85); margin-top:.3rem;">Encouraged, not taken formally — but you're responsible for everything covered in class and lab.</div>
+        </div>
+        <div style="border-radius:.6rem; padding:1.1rem 1.3rem; background:#96742A;">
+          <div style="font-size:.85rem; font-weight:800; color:#fff;">📊 Real Data, Real Banks</div>
+          <div style="font-size:.78rem; line-height:1.5; color:rgba(255,255,255,.85); margin-top:.3rem;">Every assignment runs on real market data — often a real bank — never made-up numbers.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ══════ MAIN ══════ -->
+    <div style="flex:2 1 480px;">
+
+      <!-- COURSE OBJECTIVE -->
+      <div id="objective" style="margin-bottom:3.5rem;">
+        <div style="display:inline-block; font-size:.68rem; font-weight:800; letter-spacing:.18em; text-transform:uppercase; background:rgba(150,116,42,.12); color:#7A5D22; padding:.22rem .7rem; border-radius:.25rem; margin-bottom:.9rem;">Course Objective</div>
+        <div style="font-family:Georgia, 'Times New Roman', serif; font-size:clamp(1.5rem, 3.5vw, 2rem); font-weight:700; color:#0B2545; margin-bottom:1.25rem; line-height:1.2;">What this course is about.</div>
+        <p style="font-size:.95rem; color:#5B6B80; line-height:1.85;">This course develops the economic theory of financial decision-making and applies it, quantitatively, to real financial markets. Rather than treating finance as a toolkit for picking stocks, we treat it as applied microeconomics: households and firms trade resources across time and across states of the world, prices are disciplined by the law of one price and no-arbitrage, and financial institutions exist because they do specific economic work — pooling risk, moving resources across time, producing information markets can price, and solving incentive problems that would otherwise stop trades from happening at all.</p>
+        <p style="font-size:.95rem; color:#5B6B80; line-height:1.85; margin-top:1rem;">You'll build a working, quantitative understanding of how markets actually price risk, using real market and regulatory data — Treasury yields, bank balance sheets, stock and option prices. In Excel, you'll value bonds and equities, measure and hedge interest-rate risk, build efficient portfolios, estimate a firm's cost of capital with the CAPM, and price options and credit risk with Black-Scholes and Merton. Real episodes, including the 2023 collapse of Silicon Valley Bank, show where the theory holds up and where it breaks.</p>
+        <p style="font-size:.95rem; color:#5B6B80; line-height:1.85; margin-top:1rem;">Real fluency in financial economics plus a spreadsheet toolkit for analyzing risk in banking and financial markets — that combination is useful preparation for financial analysis, bank risk management, financial consulting, or graduate work in finance or economics.</p>
+      </div>
+
+      <!-- MODULES -->
+      <div id="modules" style="margin-bottom:3.5rem;">
+        <div style="display:inline-block; font-size:.68rem; font-weight:800; letter-spacing:.18em; text-transform:uppercase; background:rgba(150,116,42,.12); color:#7A5D22; padding:.22rem .7rem; border-radius:.25rem; margin-bottom:.9rem;">The Journey</div>
+        <div style="font-family:Georgia, 'Times New Roman', serif; font-size:clamp(1.5rem, 3.5vw, 2rem); font-weight:700; color:#0B2545; margin-bottom:1.1rem; line-height:1.2;">Six modules, one running thread: risk.</div>
+        <p style="font-size:.95rem; color:#5B6B80; margin-bottom:1.75rem;">Each module opens a new lens on risk and financial markets, and builds toward the next. Titles link to the modules page in Canvas.</p>
+
+        <div style="border:1px solid #D7DCE3; border-radius:.75rem; overflow:hidden;">
+
+          <!-- M1 -->
+          <div style="background:#ffffff; border-bottom:1px solid #D7DCE3; border-left:5px solid #0B2545;">
+            <div style="display:flex; align-items:center; gap:1.1rem; padding:1.1rem 1.3rem;">
+              <div style="width:34px; height:34px; border-radius:.35rem; display:flex; align-items:center; justify-content:center; font-size:.78rem; font-weight:800; flex-shrink:0; background:#0B2545; color:#ffffff;">M1</div>
+              <div>
+                <div style="font-size:.95rem; font-weight:700; color:#0B2545;"><a href="https://canvas.vt.edu/courses/234715/modules" style="color:#0B2545; text-decoration:none;">The Financial System &amp; the Price of Risk</a></div>
+                <div style="font-size:.8rem; color:#5B6B80; margin-top:.15rem;">Why does a bank even exist — and what is it actually doing for the economy?</div>
+              </div>
+            </div>
+            <div style="padding:0 1.3rem 1.1rem 3.3rem;">
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">01</span><span style="color:#0B2545;">Why Finance? The Economic Role of Financial Markets</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">02</span><span style="color:#0B2545;">The Six Functions of Financial Intermediaries</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">03</span><span style="color:#0B2545;">Interest Rates, Risk Premia &amp; the Historical Record</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- M2 -->
+          <div style="background:#ffffff; border-bottom:1px solid #D7DCE3; border-left:5px solid #1E3A5F;">
+            <div style="display:flex; align-items:center; gap:1.1rem; padding:1.1rem 1.3rem;">
+              <div style="width:34px; height:34px; border-radius:.35rem; display:flex; align-items:center; justify-content:center; font-size:.78rem; font-weight:800; flex-shrink:0; background:#1E3A5F; color:#ffffff;">M2</div>
+              <div>
+                <div style="font-size:.95rem; font-weight:700; color:#0B2545;"><a href="https://canvas.vt.edu/courses/234715/modules" style="color:#0B2545; text-decoration:none;">Time, Valuation &amp; the Term Structure</a></div>
+                <div style="font-size:.8rem; color:#5B6B80; margin-top:.15rem;">What is a dollar tomorrow really worth today — and how do markets enforce that price?</div>
+              </div>
+            </div>
+            <div style="padding:0 1.3rem 1.1rem 3.3rem;">
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">04</span><span style="color:#0B2545;">Time Value of Money &amp; Discounting</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">05</span><span style="color:#0B2545;">The Law of One Price &amp; No-Arbitrage</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">06</span><span style="color:#0B2545;">Valuing Bonds: Yields, Prices &amp; the Term Structure</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">07</span><span style="color:#0B2545;">Valuing Common Stocks</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- M3 -->
+          <div style="background:#ffffff; border-bottom:1px solid #D7DCE3; border-left:5px solid #2F4F7D;">
+            <div style="display:flex; align-items:center; gap:1.1rem; padding:1.1rem 1.3rem;">
+              <div style="width:34px; height:34px; border-radius:.35rem; display:flex; align-items:center; justify-content:center; font-size:.78rem; font-weight:800; flex-shrink:0; background:#2F4F7D; color:#ffffff;">M3</div>
+              <div>
+                <div style="font-size:.95rem; font-weight:700; color:#0B2545;"><a href="https://canvas.vt.edu/courses/234715/modules" style="color:#0B2545; text-decoration:none;">Risk Management &amp; the Economics of Risk Transfer</a></div>
+                <div style="font-size:.8rem; color:#5B6B80; margin-top:.15rem;">How do you turn risk into something you can actually manage, price, and trade away?</div>
+              </div>
+            </div>
+            <div style="padding:0 1.3rem 1.1rem 3.3rem;">
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">08</span><span style="color:#0B2545;">What Is Risk? Hedging, Insuring &amp; Diversifying</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">09</span><span style="color:#0B2545;">The Diversification Principle</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">10</span><span style="color:#0B2545;">Options as Insurance</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- M4 -->
+          <div style="background:#ffffff; border-bottom:1px solid #D7DCE3; border-left:5px solid #3D6FB4;">
+            <div style="display:flex; align-items:center; gap:1.1rem; padding:1.1rem 1.3rem;">
+              <div style="width:34px; height:34px; border-radius:.35rem; display:flex; align-items:center; justify-content:center; font-size:.78rem; font-weight:800; flex-shrink:0; background:#3D6FB4; color:#ffffff;">M4</div>
+              <div>
+                <div style="font-size:.95rem; font-weight:700; color:#0B2545;"><a href="https://canvas.vt.edu/courses/234715/modules" style="color:#0B2545; text-decoration:none;">Portfolio Choice &amp; Capital Market Equilibrium</a></div>
+                <div style="font-size:.8rem; color:#5B6B80; margin-top:.15rem;">How much of your risk actually gets rewarded — and how much is just noise?</div>
+              </div>
+            </div>
+            <div style="padding:0 1.3rem 1.1rem 3.3rem;">
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">11</span><span style="color:#0B2545;">Building the Efficient Frontier</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">12</span><span style="color:#0B2545;">The Optimal Risky Portfolio</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">13</span><span style="color:#0B2545;">The Capital Asset Pricing Model</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- M5 -->
+          <div style="background:#ffffff; border-bottom:1px solid #D7DCE3; border-left:5px solid #55677D;">
+            <div style="display:flex; align-items:center; gap:1.1rem; padding:1.1rem 1.3rem;">
+              <div style="width:34px; height:34px; border-radius:.35rem; display:flex; align-items:center; justify-content:center; font-size:.78rem; font-weight:800; flex-shrink:0; background:#55677D; color:#ffffff;">M5</div>
+              <div>
+                <div style="font-size:.95rem; font-weight:700; color:#0B2545;"><a href="https://canvas.vt.edu/courses/234715/modules" style="color:#0B2545; text-decoration:none;">Forward &amp; Futures Markets</a></div>
+                <div style="font-size:.8rem; color:#5B6B80; margin-top:.15rem;">How do you lock in tomorrow's price, today?</div>
+              </div>
+            </div>
+            <div style="padding:0 1.3rem 1.1rem 3.3rem;">
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">14</span><span style="color:#0B2545;">Forwards vs. Futures: Distinctions &amp; Mechanics</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">15</span><span style="color:#0B2545;">Hedging Interest-Rate &amp; Currency Risk with Futures</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">16</span><span style="color:#0B2545;">Spot-Futures Parity</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- M6 -->
+          <div style="background:#ffffff; border-left:5px solid #96742A;">
+            <div style="display:flex; align-items:center; gap:1.1rem; padding:1.1rem 1.3rem;">
+              <div style="width:34px; height:34px; border-radius:.35rem; display:flex; align-items:center; justify-content:center; font-size:.78rem; font-weight:800; flex-shrink:0; background:#96742A; color:#ffffff;">M6</div>
+              <div>
+                <div style="font-size:.95rem; font-weight:700; color:#0B2545;"><a href="https://canvas.vt.edu/courses/234715/modules" style="color:#0B2545; text-decoration:none;">Options and Other Contingent Claims</a></div>
+                <div style="font-size:.8rem; color:#5B6B80; margin-top:.15rem;">What does it mean that a bank's own stock is secretly an option?</div>
+              </div>
+            </div>
+            <div style="padding:0 1.3rem 1.1rem 3.3rem;">
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">17</span><span style="color:#0B2545;">Binomial &amp; Black-Scholes Option Pricing</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">18</span><span style="color:#0B2545;">Contingent-Claims Analysis of Bank Debt &amp; Equity</span>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:.7rem; font-size:.83rem; padding:.35rem 0; border-top:1px solid #D7DCE3;">
+                <span style="font-size:.68rem; font-weight:700; color:#5B6B80; background:#E7E9EE; border-radius:.2rem; padding:.1rem .4rem; flex-shrink:0; margin-top:.1rem;">19</span><span style="color:#0B2545;">Real Options</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ASSESSMENTS -->
+      <div id="assessments" style="margin-bottom:3.5rem;">
+        <div style="display:inline-block; font-size:.68rem; font-weight:800; letter-spacing:.18em; text-transform:uppercase; background:rgba(150,116,42,.12); color:#7A5D22; padding:.22rem .7rem; border-radius:.25rem; margin-bottom:.9rem;">Assessments</div>
+        <div style="font-family:Georgia, 'Times New Roman', serif; font-size:clamp(1.5rem, 3.5vw, 2rem); font-weight:700; color:#0B2545; margin-bottom:1.1rem; line-height:1.2;">How you'll be evaluated.</div>
+        <p style="font-size:.9rem; color:#5B6B80; margin-bottom:1.75rem;">See the Grading panel in the sidebar for the full weight breakdown. Full assignment details are on the syllabus and Canvas.</p>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:1.1rem;">
+
+          <div style="background:#ffffff; border:1px solid #D7DCE3; border-radius:.6rem; padding:1.4rem; border-top:4px solid #0B2545;">
+            <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:.9rem; gap:.75rem;">
+              <div style="display:flex; align-items:center; gap:.65rem;">
+                <div style="font-size:1.5rem; flex-shrink:0;">📋</div>
+                <div style="font-size:.92rem; font-weight:800; color:#0B2545;">Midterm &amp; Final</div>
+              </div>
+              <div style="font-size:.7rem; font-weight:700; color:#fff; background:#96742A; padding:.2rem .55rem; border-radius:2rem; white-space:nowrap; flex-shrink:0;">25% each</div>
+            </div>
+            <div style="font-size:.8rem; color:#5B6B80; line-height:1.65;">Closed-book, combining multiple-choice with short quantitative problems, taken via Canvas with Respondus LockDown Browser. The Midterm (50 min, in class) covers Modules 1–3; the Final (2 hrs, Dec 15 evening) covers Modules 4–6 and isn't cumulative.</div>
+            <div style="display:flex; gap:.4rem; flex-wrap:wrap; margin-top:.8rem;">
+              <span style="font-size:.62rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:.2rem .5rem; border-radius:.2rem; background:#0B2545; color:#fff;">LockDown</span>
+              <span style="font-size:.62rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:.2rem .5rem; border-radius:.2rem; background:#96742A; color:#fff;">Canvas</span>
+            </div>
+          </div>
+
+          <div style="background:#ffffff; border:1px solid #D7DCE3; border-radius:.6rem; padding:1.4rem; border-top:4px solid #55677D;">
+            <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:.9rem; gap:.75rem;">
+              <div style="display:flex; align-items:center; gap:.65rem;">
+                <div style="font-size:1.5rem; flex-shrink:0;">✏️</div>
+                <div style="font-size:.92rem; font-weight:800; color:#0B2545;">Homework</div>
+              </div>
+              <div style="font-size:.7rem; font-weight:700; color:#fff; background:#96742A; padding:.2rem .55rem; border-radius:2rem; white-space:nowrap; flex-shrink:0;">20%</div>
+            </div>
+            <div style="font-size:.8rem; color:#5B6B80; line-height:1.65;">Five Excel workbooks across the semester, each built on real market or regulatory data — never made-up numbers. About two weeks each, due Sundays at 11:59 PM, with a short write-up alongside your spreadsheet.</div>
+            <div style="display:flex; gap:.4rem; flex-wrap:wrap; margin-top:.8rem;">
+              <span style="font-size:.62rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:.2rem .5rem; border-radius:.2rem; background:#55677D; color:#fff;">Excel</span>
+              <span style="font-size:.62rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:.2rem .5rem; border-radius:.2rem; background:#96742A; color:#fff;">Canvas</span>
+            </div>
+          </div>
+
+          <div style="background:#ffffff; border:1px solid #D7DCE3; border-radius:.6rem; padding:1.4rem; border-top:4px solid #3D6FB4;">
+            <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:.9rem; gap:.75rem;">
+              <div style="display:flex; align-items:center; gap:.65rem;">
+                <div style="font-size:1.5rem; flex-shrink:0;">🏦</div>
+                <div style="font-size:.92rem; font-weight:800; color:#0B2545;">Cases</div>
+              </div>
+              <div style="font-size:.7rem; font-weight:700; color:#fff; background:#96742A; padding:.2rem .55rem; border-radius:2rem; white-space:nowrap; flex-shrink:0;">10%</div>
+            </div>
+            <div style="font-size:.8rem; color:#5B6B80; line-height:1.65;">Two integrative case studies built on real, publicly documented events — including the 2023 Silicon Valley Bank collapse. About four weeks each; you'll present Case 2 briefly to the class in the final week.</div>
+            <div style="display:flex; gap:.4rem; flex-wrap:wrap; margin-top:.8rem;">
+              <span style="font-size:.62rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:.2rem .5rem; border-radius:.2rem; background:#55677D; color:#fff;">Excel</span>
+              <span style="font-size:.62rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:.2rem .5rem; border-radius:.2rem; background:#96742A; color:#fff;">Canvas</span>
+            </div>
+          </div>
+
+          <div style="background:#ffffff; border:1px solid #D7DCE3; border-radius:.6rem; padding:1.4rem; border-top:4px solid #2F4F7D;">
+            <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:.9rem; gap:.75rem;">
+              <div style="display:flex; align-items:center; gap:.65rem;">
+                <div style="font-size:1.5rem; flex-shrink:0;">💻</div>
+                <div style="font-size:.92rem; font-weight:800; color:#0B2545;">Quizzes</div>
+              </div>
+              <div style="font-size:.7rem; font-weight:700; color:#fff; background:#96742A; padding:.2rem .55rem; border-radius:2rem; white-space:nowrap; flex-shrink:0;">20%</div>
+            </div>
+            <div style="font-size:.8rem; color:#5B6B80; line-height:1.65;">5–6 quizzes, in class via Canvas every other Monday, with Respondus LockDown Browser — you must be physically present. No remote or late submissions. Equal weight each.</div>
+            <div style="display:flex; gap:.4rem; flex-wrap:wrap; margin-top:.8rem;">
+              <span style="font-size:.62rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:.2rem .5rem; border-radius:.2rem; background:#2F4F7D; color:#fff;">In-Class</span>
+              <span style="font-size:.62rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:.2rem .5rem; border-radius:.2rem; background:#0B2545; color:#fff;">LockDown</span>
+              <span style="font-size:.62rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:.2rem .5rem; border-radius:.2rem; background:#96742A; color:#fff;">Canvas</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- POLICIES -->
+      <div id="policies">
+        <div style="display:inline-block; font-size:.68rem; font-weight:800; letter-spacing:.18em; text-transform:uppercase; background:rgba(150,116,42,.12); color:#7A5D22; padding:.22rem .7rem; border-radius:.25rem; margin-bottom:.9rem;">Policies</div>
+        <div style="font-family:Georgia, 'Times New Roman', serif; font-size:clamp(1.5rem, 3.5vw, 2rem); font-weight:700; color:#0B2545; margin-bottom:1.5rem; line-height:1.2;">The fine print. <span style="font-weight:400; color:#5B6B80;">But actually important.</span></div>
+
+        <div style="margin-bottom:2.25rem;">
+          <div style="font-size:.68rem; font-weight:800; letter-spacing:.18em; text-transform:uppercase; color:#7A5D22; margin-bottom:.7rem; padding-bottom:.45rem; border-bottom:2px solid #D7DCE3;">Missed Exams &amp; Quizzes</div>
+          <p style="font-size:.86rem; color:#5B6B80; line-height:1.75;">Students are expected to attend all exams and quizzes — there are no make-up opportunities by default. If an exam or quiz is missed for an unavoidable reason such as illness, adjustments may be considered case-by-case, but this requires valid supporting documentation.</p>
+        </div>
+
+        <div style="margin-bottom:2.25rem;">
+          <div style="font-size:.68rem; font-weight:800; letter-spacing:.18em; text-transform:uppercase; color:#7A5D22; margin-bottom:.7rem; padding-bottom:.45rem; border-bottom:2px solid #D7DCE3;">Academic Accommodations</div>
+          <p style="font-size:.86rem; color:#5B6B80; line-height:1.75;">Virginia Tech welcomes students with disabilities into the University's educational programs. The University promotes efforts to provide equal access and a culture of inclusion without altering the essential elements of coursework. If you anticipate or experience academic barriers that may be due to disability, including but not limited to ADHD, chronic or temporary medical conditions, deaf or hard of hearing, learning disability, mental health, or vision impairment, please contact the Services for Students with Disabilities (SSD) office at <strong style="color:#0B2545;">540-231-3788</strong>, <a href="mailto:ssd@vt.edu" style="color:#7A5D22;">ssd@vt.edu</a>, or visit <a href="https://ssd.vt.edu" style="color:#7A5D22;">ssd.vt.edu</a>.</p>
+          <p style="font-size:.86rem; color:#5B6B80; line-height:1.75; margin-top:.7rem;">If you have an SSD accommodation letter, please meet with me during office hours as early in the semester as possible to deliver your letter and discuss your accommodation. You must give me reasonable notice — at least a week before each exam. If there are aspects of this course that prevent you from learning or exclude you, let me know as soon as possible; together we'll develop strategies to meet both your needs and the requirements of the course.</p>
+        </div>
+
+        <div>
+          <div style="font-size:.68rem; font-weight:800; letter-spacing:.18em; text-transform:uppercase; color:#7A5D22; margin-bottom:.7rem; padding-bottom:.45rem; border-bottom:2px solid #D7DCE3;">Honor Code</div>
+          <div style="margin:1.1rem 0; padding:1rem 1.4rem; border-left:5px solid #96742A; background:rgba(150,116,42,.10); border-radius:0 .4rem .4rem 0; font-style:italic; color:#0B2545; font-size:.88rem;">"As a Hokie, I will conduct myself with honor and integrity at all times. I will not lie, cheat, or steal, nor will I accept the actions of those who do."</div>
+          <p style="font-size:.86rem; color:#5B6B80; line-height:1.75;">Students enrolled in this course are responsible for abiding by the Honor Code on each assignment and/or exam. A student who has doubts about how the Honor Code applies to any assignment is responsible for obtaining specific guidance from the course instructor before submitting the assignment for evaluation. Students are strongly discouraged from misusing sites such as Chegg and CourseHero, as well as misusing ChatGPT and other generative artificial intelligence. Ignorance of the rules does not exclude any member of the University community from the requirements and expectations of the Honor Code.</p>
+          <p style="font-size:.86rem; color:#5B6B80; line-height:1.75; margin-top:.7rem;">For more information: <a href="https://www.honorsystem.vt.edu/" style="color:#7A5D22;">honorsystem.vt.edu →</a></p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div style="background:#0B2545; padding:2.5rem 2rem; text-align:center; font-size:.78rem; color:rgba(244,246,249,.6);">
+    <p><strong style="color:rgba(244,246,249,.92);">ECON 4514 · Applied Analysis of Banking and Financial Markets · Fall 2026 · Virginia Tech</strong></p>
+    <p style="margin-top:.4rem;">Dr. Bipasha Ray · <a href="mailto:bipasha@vt.edu" style="color:rgba(244,246,249,.75);">bipasha@vt.edu</a></p>
+  </div>
+
+</div>
+</body>
+</html>
